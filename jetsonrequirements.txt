@@ -1,0 +1,15 @@
+ultralytics==8.4.41
+
+opencv-python
+numpy
+pandas
+
+scikit-learn
+joblib
+
+PyYAML
+Pillow
+scipy
+matplotlib
+psutil
+requests
